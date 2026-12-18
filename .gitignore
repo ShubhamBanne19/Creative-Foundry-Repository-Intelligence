@@ -1,0 +1,12 @@
+# Local upstream checkouts used as research sources; do not publish their code here.
+/auto-editor/
+/herk-edit-kit/
+/hyperframes/
+/video-shotcraft/
+/video-use/
+
+# Local environment and generated output.
+/.env
+/.venv/
+/node_modules/
+/dist/
