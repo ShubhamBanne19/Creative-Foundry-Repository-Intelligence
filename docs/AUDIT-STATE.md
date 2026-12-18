@@ -10,7 +10,7 @@ by the required gates.
 | Priority | Project | Inventory | Dossier documents | Source walkthrough | Independent verification | Setup/tests |
 |---:|---|---|---|---|---|---|
 | 1 | HyperFrames | Complete | 15/15 draft | Partial: selected CLI, engine, producer, core and server paths | Not started | Not run (toolchain unavailable) |
-| 2 | Video Use | Complete | 2/15 | Partial: skill, transcription and rendering helpers | Not started | Not started |
+| 2 | Video Use | Complete | 15/15 draft | Partial: skill, transcription, transcript packing, timeline, grade, render and focused tests | Not started | 26 focused tests pass with UTF-8 console (one default Windows encoding error) |
 | 3 | Auto-Editor | Complete | 2/15 | Partial: build metadata, CLI and timeline types | Not started | Not started |
 | 4 | Herk Edit Kit | Complete | 2/15 | Partial: package manifest and preview preflight | Not started | Not started |
 | 5 | Video Shotcraft | Complete | 2/15 | Partial: skill, Remotion template and test manifest | Not started | Not started |

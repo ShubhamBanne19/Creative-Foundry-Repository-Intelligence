@@ -1,7 +1,8 @@
 # Video Use — Technical Overview
 
 **Evidence snapshot:** `43cfc566833548093455c9d4a46bd69913b7e552`
-**Status:** Partial source trace of skill, transcription, and rendering helpers.
+**Status:** Partial source trace of skill and helpers; focused render tests were
+run, but independent verification is pending.
 
 ## Purpose and shape
 
