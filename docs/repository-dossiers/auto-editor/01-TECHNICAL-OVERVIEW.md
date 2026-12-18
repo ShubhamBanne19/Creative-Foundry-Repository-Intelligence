@@ -1,7 +1,8 @@
 # Auto-Editor — Technical Overview
 
 **Evidence snapshot:** `e73eda6614e1e3883a197fd5d8bdc131f439f5f7`
-**Status:** Partial source trace of build metadata, CLI, conductor, and timeline.
+**Status:** Partial source trace of CLI, edit analysis, timeline, rendering,
+build configuration, and interchange; independent verification pending.
 
 ## Purpose and shape
 
@@ -23,9 +24,10 @@ and emits rendered media or editor-interchange files.
 - `ae.nimble` declares Nim `>=2.2.2`, a native executable, tests, and build
   tasks. It also configures optional codec and FFmpeg-related build components.
 
-The README documents analysis-driven editing such as audio/motion methods, but
-the analysis algorithms and exact handoff into timeline generation still need
-to be followed through `src/analyze/` and the edit pipeline.
+The source trace now follows representative audio/motion analysis, edit
+expression, timeline construction, render selection, import/export dispatch,
+and build configuration. The complete algorithms, media matrix, and export
+fidelity remain to be verified.
 
 ## Automation and integration
 
@@ -43,6 +45,8 @@ documented.
 - `src/timeline.nim` — timeline data structures.
 - `src/analyze/`, `src/render/`, `src/exports/`, `src/imports/` — remaining
   implementation areas to trace.
+- `docs/src/docs/supported-media.md`, `.github/workflows/smoke.yml` — documented
+  media bounds and external test-suite setup.
 
 Use the corresponding commit-pinned files in
 [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor/tree/e73eda6614e1e3883a197fd5d8bdc131f439f5f7).
@@ -53,3 +57,5 @@ Use the corresponding commit-pinned files in
 - Performance and resource constraints for analysis and rendering.
 - Exact interchange fidelity and which editor formats are actively tested.
 - Whether a supported library interface exists beyond CLI invocation.
+- Build and test reproducibility; the pinned checkout does not include its
+  external CI test suite and Nim is unavailable in this environment.
