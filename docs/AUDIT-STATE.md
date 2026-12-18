@@ -1,25 +1,34 @@
 # Audit State
 
-**Overall status: initial comparison in progress.** Root documentation and
-layouts were inspected for all five projects. A first pass also checked selected
-manifests, entry points, and workflow helpers; detailed code walkthroughs,
-runtime validation, dependency compatibility, security, and performance audits
-remain incomplete.
+**Overall status: dossier research in progress.** The initial documentation and
+selected source paths have been inspected for all five projects. The required
+15-document dossiers are incomplete, and no dossier has passed independent
+verification. The architecture council has not started. Application development
+is blocked by the required gates.
 
-| Priority | Project | Inventory | Source walkthrough | Setup/tests | Cross-project comparison |
-|---:|---|---|---|---|---|
-| 1 | HyperFrames | Complete | Partial: CLI, engine, producer manifests/docs | Not started | Initial |
-| 2 | Video Use | Complete | Partial: skill, transcription and rendering helpers | Not started | Initial |
-| 3 | Auto-Editor | Complete | Partial: build metadata, CLI and timeline types | Not started | Initial |
-| 4 | Herk Edit Kit | Complete | Partial: package manifest and preview preflight | Not started | Initial |
-| 5 | Video Shotcraft | Complete | Partial: skill, Remotion template and test manifest | Not started | Initial |
+| Priority | Project | Inventory | Dossier documents | Source walkthrough | Independent verification | Setup/tests |
+|---:|---|---|---|---|---|---|
+| 1 | HyperFrames | Complete | 2/15 | Partial: CLI, engine, producer manifests/docs | Not started | Not started |
+| 2 | Video Use | Complete | 2/15 | Partial: skill, transcription and rendering helpers | Not started | Not started |
+| 3 | Auto-Editor | Complete | 2/15 | Partial: build metadata, CLI and timeline types | Not started | Not started |
+| 4 | Herk Edit Kit | Complete | 2/15 | Partial: package manifest and preview preflight | Not started | Not started |
+| 5 | Video Shotcraft | Complete | 2/15 | Partial: skill, Remotion template and test manifest | Not started | Not started |
 
-## Next steps
+Cross-project comparison: preliminary only.
+Architecture council: not started.
+Application development: blocked.
 
-1. Complete the source walkthroughs and cite implementation/test evidence in
-   the 14 planned documents for each project.
-2. Verify dependency and interface compatibility with focused tests or
-   reproducible examples; current version differences are signals to test, not
-   proof of incompatibility.
-3. Complete licensing/provenance checks before proposing code or asset reuse.
-4. Update this register when any upstream snapshot changes.
+## Required sequence and next steps
+
+1. Finish all five 15-document dossiers at the pinned SHAs.
+2. Independently verify each dossier against source, tests, and citations; log
+   corrections and pass/block status separately.
+3. Commit the verified dossiers to this repository.
+4. Run the architecture council using the D1-D4 baseline and approved dossiers.
+5. Resolve disagreements and approve decisions with evidence and acceptance
+   criteria.
+6. Only then unblock application development.
+
+Compatibility tests, licensing/provenance checks, detailed security and
+performance audits belong in the dossier or council evidence as appropriate.
+Current comparison notes are preliminary research only.

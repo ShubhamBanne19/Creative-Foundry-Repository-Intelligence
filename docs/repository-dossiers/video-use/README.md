@@ -34,7 +34,8 @@ a partial trace, not a full workflow or quality audit.
 - How does this workflow overlap with Auto-Editor and Herk Edit Kit?
 
 See the [technical overview](01-TECHNICAL-OVERVIEW.md) for the initial
-implementation trace.
+implementation trace. This is not an approved architecture decision.
 
-See the [source register](../../AUDIT-REGISTER.md), [audit scope](../../AUDIT-SCOPE.md),
-and [audit state](../../AUDIT-STATE.md).
+See the [source register](../../AUDIT-REGISTER.md),
+[audit scope](../../AUDIT-SCOPE.md), and
+[audit state](../../AUDIT-STATE.md).

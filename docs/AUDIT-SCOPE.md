@@ -1,10 +1,10 @@
 # Audit Scope
 
-This repository is a comparative engineering reference library for the five
-upstream projects listed in the [source register](AUDIT-REGISTER.md). The
-dossiers must describe actual implementations, cite evidence at pinned
-revisions, and distinguish verified facts from assumptions or open questions.
-They are not intended to be five feature-list summaries.
+This is the repository-documentation workstream for five upstream projects
+listed in the [source register](AUDIT-REGISTER.md). The dossiers must describe
+actual implementations, cite evidence at pinned revisions, and distinguish
+verified facts from assumptions or open questions. They are not intended to
+be five feature-list summaries or approved application architecture.
 
 ## Questions the completed audit must answer
 
@@ -22,7 +22,7 @@ They are not intended to be five feature-list summaries.
 ## Dossier structure
 
 Create these documents under each project directory in
-`repository-dossiers/<project>/`:
+`docs/repository-dossiers/<project>/`:
 
 1. `README.md` — dossier index, project identity, evidence revision, and status.
 2. `01-TECHNICAL-OVERVIEW.md`
@@ -40,9 +40,12 @@ Create these documents under each project directory in
 14. `13-IMPROVEMENT-ROADMAP.md`
 15. `14-EVIDENCE-AND-SOURCE-COVERAGE.md`
 
-The cross-project comparison belongs in `docs/` and should link to the relevant
-evidence in each dossier. Do not claim compatibility or recommend a merge until
-the corresponding implementations and constraints have been checked.
+The cross-project comparison belongs in
+`architecture-research/COMPARATIVE-TECHNICAL-OVERVIEW.md` and should link to
+the relevant evidence in each dossier. Mark it preliminary until all dossiers
+are complete and independently verified. Do not claim compatibility or
+recommend a merge until the corresponding implementations and constraints
+have been checked.
 
 ## Evidence and status conventions
 
@@ -55,6 +58,7 @@ the corresponding implementations and constraints have been checked.
   evidence.
 - **Unknown**: insufficient evidence; state what needs to be inspected.
 
-The [audit state](AUDIT-STATE.md) is the source of truth for progress. Update it
-when evidence is added; do not mark a dossier complete based on a README review
-alone.
+The [audit state](AUDIT-STATE.md) is the source of truth for dossier progress.
+The independent verification result must be recorded separately from author
+findings. Update status when evidence is added; do not mark a dossier complete
+based on a README review alone.
