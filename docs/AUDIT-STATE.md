@@ -1,14 +1,15 @@
 # Audit State
 
-**Overall status: dossier research in progress.** The initial documentation and
-selected source paths have been inspected for all five projects. The required
-15-document dossiers are incomplete, and no dossier has passed independent
-verification. The architecture council has not started. Application development
-is blocked by the required gates.
+**Overall status: dossier research in progress.** Initial documentation and
+selected source paths have been inspected for all five projects. HyperFrames
+has 15/15 draft documents, but its source coverage is partial; the other four
+dossiers remain incomplete. No dossier has passed independent verification.
+The architecture council has not started. Application development is blocked
+by the required gates.
 
 | Priority | Project | Inventory | Dossier documents | Source walkthrough | Independent verification | Setup/tests |
 |---:|---|---|---|---|---|---|
-| 1 | HyperFrames | Complete | 2/15 | Partial: CLI, engine, producer manifests/docs | Not started | Not started |
+| 1 | HyperFrames | Complete | 15/15 draft | Partial: selected CLI, engine, producer, core and server paths | Not started | Not run (toolchain unavailable) |
 | 2 | Video Use | Complete | 2/15 | Partial: skill, transcription and rendering helpers | Not started | Not started |
 | 3 | Auto-Editor | Complete | 2/15 | Partial: build metadata, CLI and timeline types | Not started | Not started |
 | 4 | Herk Edit Kit | Complete | 2/15 | Partial: package manifest and preview preflight | Not started | Not started |
