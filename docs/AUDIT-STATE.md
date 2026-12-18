@@ -2,17 +2,17 @@
 
 **Overall status: dossier research in progress.** Initial documentation and
 selected source paths have been inspected for all five projects. HyperFrames,
-Video Use, and Auto-Editor each have 15/15 draft documents, with partial source
-coverage. Herk Edit Kit and Video Shotcraft remain incomplete. No dossier has
-passed independent verification. The architecture council has not started.
-Application development is blocked by the required gates.
+Video Use, Auto-Editor, and Herk Edit Kit each have 15/15 draft documents, with
+partial source coverage. Video Shotcraft remains incomplete.
+No dossier has passed independent verification. The architecture council has
+not started. Application development is blocked by the required gates.
 
 | Priority | Project | Inventory | Dossier documents | Source walkthrough | Independent verification | Setup/tests |
 |---:|---|---|---|---|---|---|
 | 1 | HyperFrames | Complete | 15/15 draft | Partial: selected CLI, engine, producer, core and server paths | Not started | Not run (toolchain unavailable) |
 | 2 | Video Use | Complete | 15/15 draft | Partial: skill, transcription, transcript packing, timeline, grade, render and focused tests | Not started | 26 focused tests pass with UTF-8 console (one default Windows encoding error) |
 | 3 | Auto-Editor | Complete | 15/15 draft | Partial: CLI, analysis, timeline, render, interchange and build/CI paths | Not started | Not run (Nim unavailable; CI tests are external to checkout) |
-| 4 | Herk Edit Kit | Complete | 2/15 | Partial: package manifest and preview preflight | Not started | Not started |
+| 4 | Herk Edit Kit | Complete | 15/15 draft | Partial: workflow, representative scripts, validators, skills, tests and CI | Not started | `npm run check` and starter preflight pass; 11 tests pass by explicit paths; Node 22 render checks not run |
 | 5 | Video Shotcraft | Complete | 2/15 | Partial: skill, Remotion template and test manifest | Not started | Not started |
 
 Cross-project comparison: preliminary only.

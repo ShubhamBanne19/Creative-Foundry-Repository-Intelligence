@@ -1,50 +1,68 @@
 # Herk Edit Kit — Technical Overview
 
 **Evidence snapshot:** `10511e5af86fc47756ea89803b397422e2d89284`
-**Status:** Partial source trace of manifest and preview preflight.
+**Status:** Selected source paths and focused checks inspected; independent
+verification pending.
 
 ## Purpose and shape
 
-Herk Edit Kit is an agent-oriented editing kit built around HyperFrames. Its
-Node scripts, agent skills, helper tooling, style assets, and project templates
-form a workflow layer. The inspected package manifest exposes setup, new-video,
-preflight, transcription, beat validation, catalog, and test commands.
+Herk Edit Kit is an agent-guided video-editing workspace for Codex and Claude
+Code. It combines editing instructions and skills, local Node.js utilities,
+HyperFrames compositions, GSAP-based motion graphics, templates, a card
+catalogue, examples, and verification tools. It is not a standalone video
+editing engine or a hosted application.
 
-## Implementation boundaries evidenced in source
+The documented workflow turns source footage and a word-timed transcript into
+reviewed cuts, a retimed transcript, a story and visual plan, a HyperFrames
+composition, and a reviewed render. Editorial judgment remains necessary:
+mistake candidates are review-gated, and automated checks do not prove visual
+or audio quality.
 
-The manifest requires Node `>=22` and declares `hyperframes` `0.7.109`,
-GSAP `3.14.2`, and Playwright `^1.59.1` as development dependencies. The
-inspected `scripts/preflight.mjs` accepts a project directory, reads its
-`index.html`, and checks composition structure and timeline registrations
-associated with HyperFrames preview. This is a validation script, not a render
-engine.
+## Main implementation areas
 
-The kit README describes a broader collection of workflows and scripts. Its
-full runtime path—especially which steps run through HyperFrames, FFmpeg,
-browser automation, or external services—still needs to be mapped.
+- `AGENTS.md` and `CLAUDE.md` provide the shared workspace operating guide.
+- `.claude/skills/` is the canonical skill tree; `.agents/skills/` is generated
+  for Codex. The pinned checkout contains 15 directories in each tree.
+- `scripts/` contains setup, project scaffolding, transcription, preflight,
+  transcript conversion, registry, and review utilities.
+- Skill-local scripts implement transcript-driven silence/mistake edits and
+  short-form plan/footage validation.
+- `style-library/` contains two styles and 406 draft cards; `style-templates/`
+  contains two whole-scene starting points.
+- `examples/` contains synthetic fixtures and starter material; `video-projects/`
+  retains published teaching examples.
 
-## Compatibility signal
+## Runtime and dependency boundary
 
-At this pinned revision, the kit's declared HyperFrames package version is
-`0.7.109`, while the inspected HyperFrames engine and producer manifests are
-`0.10.49`. This is a version-skew signal only. Check the exact CLI/package APIs
-used by the kit and run its workflows against candidate versions before
-calling this a break or proposing an upgrade.
+The root `package.json` declares Node.js `>=22`, HyperFrames `0.7.109`, GSAP
+`3.14.2`, and Playwright `^1.59.1` as development dependencies. The package is
+CommonJS by default; new tools use `.mjs` modules. FFmpeg/ffprobe and Chrome or
+Chromium are external runtime requirements for media processing and rendering.
 
-## Evidence references
+HyperFrames supplies composition linting, preview, and rendering. The kit adds
+editing workflow and validation around that engine; it does not replace it.
+External services such as ElevenLabs and Kie.ai are optional, user-configured
+providers, not local package services.
 
-- `package.json` — runtime requirement, dependencies, and scripts.
-- `scripts/preflight.mjs` — HTML preflight checks.
-- `scripts/`, `.claude/skills/`, `.agents/skills/`, `docs/` — workflows and
-  implementation to trace.
+## Evidence and limits
 
-Use the corresponding commit-pinned files in
-[nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit/tree/10511e5af86fc47756ea89803b397422e2d89284).
+The source trace covers representative transcription, silence and mistake
+editing, preflight, beat timing, short-form planning, distribution checks, and
+CI. The local distribution check passed. All 11 test cases passed when the two
+test files were passed explicitly to Node. The declared `npm test` command did
+not run in this environment: Node 20.18.1 is below the project's Node 22
+minimum, and its Windows shell did not expand the script's `tests/*.test.mjs`
+argument. The pinned project has no installed `node_modules`; render and
+HyperFrames CLI checks were not repeated.
 
-## Not yet established
+The root README advertises 15 skills; `docs/VERIFICATION.md` describes 14
+canonical skills in a release record. The pinned tree currently has 15
+directories in each skill tree. Treat the release-document count as a
+documentation discrepancy pending independent verification.
 
-- The exact relationship between every skill, helper script, and HyperFrames
-  package/API.
-- Whether all documented workflows function with the declared package versions.
-- Required versus optional paid services and credential handling.
-- Test coverage for generated edits and output quality.
+## Pinned evidence
+
+- [`package.json`](https://github.com/nateherkai/herk-edit-kit/blob/10511e5af86fc47756ea89803b397422e2d89284/package.json)
+- [`scripts/`](https://github.com/nateherkai/herk-edit-kit/tree/10511e5af86fc47756ea89803b397422e2d89284/scripts)
+- [`.claude/skills/`](https://github.com/nateherkai/herk-edit-kit/tree/10511e5af86fc47756ea89803b397422e2d89284/.claude/skills)
+- [`docs/WORKFLOW.md`](https://github.com/nateherkai/herk-edit-kit/blob/10511e5af86fc47756ea89803b397422e2d89284/docs/WORKFLOW.md)
